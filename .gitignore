@@ -1,0 +1,6 @@
+# Your own results and Python leftovers
+flickr-heatmap.html
+flickr-heatmap-sample.html
+credentials.json
+__pycache__/
+.DS_Store
