@@ -15,9 +15,9 @@ On the page you can:
 ## What you need
 
 - Python 3.9 or newer. There is nothing else to install.
-- Your own Flickr API key and secret. [Flickr offers API keys only to Pro subscribers](https://www.flickrhelp.com/hc/en-us/articles/4404070036884-Flickr-API).
+- Your own Flickr API key and secret. [Flickr offers API keys to Pro subscribers](https://www.flickrhelp.com/hc/en-us/articles/4404070036884-Flickr-API).
 
-To see how it looks first, run the demo. It needs no key:
+To see how it looks first, you can run the demo which doesn't needs a key:
 
 ```
 python3 flickr_heatmap.py --demo
@@ -53,13 +53,13 @@ You can also supply the key and secret as `FLICKR_API_KEY` and `FLICKR_API_SECRE
 ## Your privacy
 
 - The script asks Flickr for **read-only** access. It can't change or delete anything.
-- It contacts only Flickr. Your counts go into a page on your own computer.
+- It only contacts Flickr. Your counts go into a page on your own computer.
 - Your key, secret and sign-in are saved unencrypted in `~/.config/flickr-heatmap/credentials.json`. On macOS and Linux, only your user account can read that file. Never share it.
 - To withdraw access, run `--forget` and also remove the app in your Flickr account settings.
 
 ## Good to know
 
-- Photos without a camera date use their upload time as the date taken, so scans can land in the wrong month.
+- Photos without a camera date use their upload time as the date taken.
 - Upload months follow your computer's time zone.
 - The current month isn't counted as thin, because it isn't over.
 - If the monthly counts don't add up to Flickr's own total, the script tells you.
